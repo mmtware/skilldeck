@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./skilldeck_logo.webp" alt="SkillDeck logo" width="180" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563eb,100:06b6d4&height=190&section=header&text=SkillDeck&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Discover%20and%20manage%20AI%20agent%20skills&descAlignY=58&descSize=17" alt="SkillDeck banner" />
 
   # SkillDeck
 
