@@ -7,11 +7,21 @@
 
   Browse curated skills, install them in your preferred agent, and see where each skill is already available.
 
+  <p>
+    <img alt="GitHub stars" src="https://img.shields.io/github/stars/mmtware/skilldeck?style=for-the-badge&logo=github&color=6D5EF7" />
+    <img alt="GitHub forks" src="https://img.shields.io/github/forks/mmtware/skilldeck?style=for-the-badge&logo=github&color=6D5EF7" />
+    <img alt="GitHub watchers" src="https://img.shields.io/github/watchers/mmtware/skilldeck?style=for-the-badge&logo=github&color=6D5EF7" />
+  </p>
+  <p>
+    <img alt="GitHub release" src="https://img.shields.io/github/v/release/mmtware/skilldeck?style=for-the-badge&logo=github&color=6D5EF7" />
+    <img alt="GitHub all releases downloads" src="https://img.shields.io/github/downloads/mmtware/skilldeck/total?style=for-the-badge&logo=github&color=6D5EF7" />
+  </p>
+
   <a href="https://github.com/mmtware/skilldeck/releases">
-    <img alt="Download latest release" src="https://img.shields.io/badge/Download-Latest%20Release-6D5EF7?style=for-the-badge" />
+    <img alt="Download latest release" src="https://img.shields.io/badge/Download-Latest%20Release-6D5EF7?style=for-the-badge&logo=github" />
   </a>
   <a href="https://github.com/mmtware/skilldeck/issues/new/choose">
-    <img alt="Report a problem" src="https://img.shields.io/badge/Report- an%20Issue-24292f?style=for-the-badge" />
+    <img alt="Report an issue" src="https://img.shields.io/badge/Report-An%20Issue-24292f?style=for-the-badge&logo=github" />
   </a>
 
   <br />
@@ -49,7 +59,7 @@ Download the latest installer for **Windows, macOS, or Linux** from GitHub Relea
 
 <div align="center">
   <a href="https://github.com/mmtware/skilldeck/releases">
-    <img alt="Get SkillDeck" src="https://img.shields.io/badge/Get%20SkillDeck-Choose%20your%20platform-6D5EF7?style=for-the-badge" />
+    <img alt="Get SkillDeck" src="https://img.shields.io/badge/Get%20SkillDeck-Choose%20your%20platform-6D5EF7?style=for-the-badge&logo=github" />
   </a>
 </div>
 
