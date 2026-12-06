@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:111827,50:7c3aed,100:06b6d4&height=190&section=header&text=SkillDeck&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Browse%20%E2%80%A2%20Install%20%E2%80%A2%20Track&descAlignY=58&descSize=17" alt="SkillDeck cylinder banner" />
+![SkillDeck Cyber Banner](https://vercel.app)
 
   **One place to discover and manage AI agent skills.**
 
