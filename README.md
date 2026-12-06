@@ -1,15 +1,60 @@
-# SkillDeck
+<div align="center">
+  <img src="./skilldeck_logo.webp" alt="SkillDeck logo" width="180" />
 
-**Universal AI Agent Skill Manager** — Discover, install, and manage skills across Claude Code, Cursor, Gemini CLI / Antigravity, Windsurf, and Universal (`.agents`).
+  # SkillDeck
+
+  **One place to discover and manage AI agent skills.**
+
+  Browse curated skills, install them in your preferred agent, and see where each skill is already available.
+
+  <a href="https://github.com/mmtware/skilldeck/releases">
+    <img alt="Download latest release" src="https://img.shields.io/badge/Download-Latest%20Release-6D5EF7?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/mmtware/skilldeck/issues/new/choose">
+    <img alt="Report a problem" src="https://img.shields.io/badge/Report- an%20Issue-24292f?style=for-the-badge" />
+  </a>
+
+  <br />
+
+  <sub>For Claude Code · Cursor · Gemini CLI / Antigravity · Windsurf · Universal agents</sub>
+</div>
+
+---
+
+## Why SkillDeck?
+
+AI agent skills are scattered across tools and folders. SkillDeck gives you one desktop app to find the skills you need, install them where you work, and keep track of them across agents.
 
 ## Features
 
-- **Discover & Install:** Browse curated skills and install them with one click (`npx`, `uvx`, `git`).
-- **Target-Agent-Aware Detection:** Automatically detects installed skills per agent as well as Universal (`.agents`) skills.
-- **Cross-Agent Visibility:** See which agents already have a skill installed before adding it to another.
-- **Non-Interactive CLI Execution:** Automatically handles TTY prompts and streams live terminal output.
-- **Multi-Language & Themes:** English & Turkish UI with customizable themes.
+- **Discover and install** — Browse curated skills and install with `npx`, `uvx`, or `git`.
+- **Agent-aware detection** — Find installed skills for each supported agent, including Universal `.agents` skills.
+- **Cross-agent visibility** — Check where a skill is already installed before adding it elsewhere.
+- **Live terminal output** — Follow command output as installations run; SkillDeck also handles TTY prompts automatically.
+- **English and Turkish** — Use the interface in either language, with customizable themes.
+
+## Supported agents
+
+| Agent | Skills support |
+| --- | --- |
+| Claude Code | Agent-specific skills |
+| Cursor | Agent-specific skills |
+| Gemini CLI / Antigravity | Agent-specific skills |
+| Windsurf | Agent-specific skills |
+| Universal agents | `.agents` skills |
 
 ## Download
 
-Get the latest installer for Windows, macOS, and Linux from the [Releases](https://github.com/mmtware/skilldeck/releases) page.
+Download the latest installer for **Windows, macOS, or Linux** from GitHub Releases.
+
+<div align="center">
+  <a href="https://github.com/mmtware/skilldeck/releases">
+    <img alt="Get SkillDeck" src="https://img.shields.io/badge/Get%20SkillDeck-Choose%20your%20platform-6D5EF7?style=for-the-badge" />
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <sub>Made for a smoother, more connected AI-agent workflow.</sub>
+</div>
